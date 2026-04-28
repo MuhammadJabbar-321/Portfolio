@@ -21,17 +21,3 @@ Author
 
 Muhammad Jabbar
 
-
----
-
-# 🧠 4. FIX app.py FOR GITHUB (IMPORTANT)
-
-Change this:
-
-```python
-app.run(debug=True)
-
-TO:
-
-if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
