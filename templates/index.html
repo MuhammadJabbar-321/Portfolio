@@ -1,0 +1,366 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero" data-aos="fade-up">
+
+    <img src="{{ url_for('static', filename='images/profile.png') }}" class="profile">
+
+    <h1>Muhammad Jabbar</h1>
+
+    <p id="typing" class="typing-text"></p>
+
+    <div class="contact-box">
+        <p>📞 +92 3119309027</p>
+        <p>✉ jm9188363@email.com</p>
+        <p>📍 Talagang, Pakistan</p>
+
+        <div class="socials">
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            <a href="https://github.com" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section" data-aos="fade-right">
+<h2>About Me</h2>
+
+<p>
+Highly motivated 4th-semester Computer Science student with strong experience
+in full-stack web development, data structures, and AI-based applications.
+Skilled in building responsive, user-focused systems using modern technologies.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section" data-aos="fade-left">
+
+<h2>Technical Skills</h2>
+
+<h3>Languages</h3>
+<div class="skills">
+    <span>Python</span>
+    <span>C++</span>
+    <span>JavaScript</span>
+    <span>SQL</span>
+    <span>Java</span>
+</div>
+
+<h3>Frameworks</h3>
+<div class="skills">
+    <span>React</span>
+    <span>Next.js</span>
+    <span>Node.js</span>
+    <span>Express</span>
+    <span>Tailwind</span>
+</div>
+
+<h3>Tools</h3>
+<div class="skills">
+    <span>Git</span>
+    <span>Docker</span>
+    <span>MongoDB</span>
+    <span>Figma</span>
+    <span>VS Code</span>
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+
+<h2>Education</h2>
+
+<div class="card">
+<h3>BS Computer Science (2024 — 2028)</h3>
+
+<p>Riphah International University, Islamabad</p>
+
+<p><b>CGPA:</b> 4.00 / 4.0</p>
+
+<p><b>Dean’s Honor List (All Semesters)</b></p>
+
+<p>
+<b>Coursework:</b> Data Structures, OOP, Algorithms,
+Database Systems, Web Engineering, Operating Systems
+</p>
+</div>
+
+</section>
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section" data-aos="fade-up">
+
+<h2>Licenses & Certifications</h2>
+
+<div class="cert-grid">
+
+    <!-- 1 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/cognitive.png') }}" class="cert-logo">
+            <div>
+                <h3>SQL and Relational Databases 101</h3>
+                <p>Issued Apr 2026</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://courses.cognitiveclass.ai/certificates/16e6a3bdb9f24ec8b9280dcf72112c75" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+    <!-- 2 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/cisco.png') }}" class="cert-logo">
+            <div>
+                <h3>Introduction to Cybersecurity</h3>
+                <p>Issued 2026</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://www.credly.com/badges/9b5cfec9-0fbf-4d0e-b0ac-4aac1a1949b9" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+    <!-- 3 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/cisco.png') }}" class="cert-logo">
+            <div>
+                <h3>C++ Advanced</h3>
+                <p>Issued Dec 2025</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://www.credly.com/badges/7c03ab41-b08c-41dd-a11e-aa3787e58321" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+    <!-- 4 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/cisco.png') }}" class="cert-logo">
+            <div>
+                <h3>Computer Hardware Basics</h3>
+                <p>Issued Nov 2024</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://www.credly.com/badges/c802f333-0c09-45be-a05f-6bfae681878f" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+    <!-- 5 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/cisco.png') }}" class="cert-logo">
+            <div>
+                <h3>Introduction to IoT</h3>
+                <p>Issued Apr 2025</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://www.credly.com/badges/6c6990df-28e1-4fd1-b304-5fceb44ef37d" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+    <!-- 6 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/cisco.png') }}" class="cert-logo">
+            <div>
+                <h3>Discovering Entrepreneurship</h3>
+                <p>Issued Nov 2025</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://www.credly.com/badges/9bc09ad4-09be-4561-bcef-b9429194496d" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+    <!-- 7 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/cisco.png') }}" class="cert-logo">
+            <div>
+                <h3>Engaging Stakeholders for Success</h3>
+                <p>Issued Oct 2025</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://www.credly.com/badges/2684fe38-8ebe-4adf-8dad-65649dec6f14" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+    <!-- 8 -->
+    <div class="cert-card">
+        <div class="cert-header">
+            <img src="{{ url_for('static', filename='images/cert/ispr.png') }}" class="cert-logo">
+            <div>
+                <h3>ISPR Certified</h3>
+                <p>Issued Mar 2026</p>
+            </div>
+        </div>
+        <a class="cert-btn" href="https://media.licdn.com/dms/image/v2/D4D2DAQGHb6Ax3uX-Qw/profile-treasury-image-shrink_480_480/B4DZ2mISY8KMAM-" target="_blank">
+            View Credential
+        </a>
+    </div>
+
+</div>
+
+</section>
+<!-- PROJECTS -->
+<section id="projects" class="section" data-aos="fade-up">
+
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+    <!-- 1 -->
+    <div class="project-card">
+        <h3>Chatbot – Gemini AI</h3>
+        <p>
+            Python-based chatbot using Google Gemini API for real-time intelligent responses.
+        </p>
+        <div class="tags">
+            <span>Python</span>
+            <span>AI</span>
+            <span>Gemini API</span>
+        </div>
+        <a class="project-btn" target="_blank"
+           href="https://github.com/MuhammadJabbar-321/Chatbot-Gemini">
+           GitHub
+        </a>
+    </div>
+
+    <!-- 2 -->
+    <div class="project-card">
+        <h3>AI Voice Assistant (SHIFRA 2.0)</h3>
+        <p>
+            Voice-activated intelligent assistant powered by Google Gemini API for interactive web experience.
+        </p>
+        <div class="tags">
+            <span>JavaScript</span>
+            <span>AI</span>
+            <span>Voice Control</span>
+        </div>
+        <a class="project-btn" target="_blank"
+           href="https://github.com/MuhammadJabbar-321/Ai-Voice-Assistant">
+           GitHub
+        </a>
+    </div>
+
+    <!-- 3 -->
+    <div class="project-card">
+        <h3>DOOM Style FPS Game</h3>
+        <p>
+            2.5D FPS game with raycasting engine, enemy AI, player movement and health system.
+        </p>
+        <div class="tags">
+            <span>Python</span>
+            <span>Pygame</span>
+            <span>Game Dev</span>
+        </div>
+        <a class="project-btn" target="_blank"
+           href="https://github.com/MuhammadJabbar-321/DOOM-Style-Game">
+           GitHub
+        </a>
+    </div>
+
+    <!-- 4 -->
+    <div class="project-card">
+        <h3>House Price Prediction</h3>
+        <p>
+            Machine learning regression model with Tkinter GUI for real-time house price prediction.
+        </p>
+        <div class="tags">
+            <span>Python</span>
+            <span>Machine Learning</span>
+            <span>Scikit-learn</span>
+        </div>
+        <a class="project-btn" target="_blank"
+           href="https://github.com/MuhammadJabbar-321/House-Price-Prediction">
+           GitHub
+        </a>
+    </div>
+
+    <!-- 5 -->
+    <div class="project-card">
+        <h3>Library Management System (DSA)</h3>
+        <p>
+            Console-based system with add, delete, issue, return, search & sorting functionality.
+        </p>
+        <div class="tags">
+            <span>C++</span>
+            <span>DSA</span>
+        </div>
+        <a class="project-btn" target="_blank"
+           href="https://github.com/MuhammadJabbar-321/Library-Managment-System-DSA">
+           GitHub
+        </a>
+    </div>
+
+    <!-- 6 -->
+    <div class="project-card">
+        <h3>Staff Management System (Java OOP)</h3>
+        <p>
+            HR system built using OOP principles for managing staff records and operations.
+        </p>
+        <div class="tags">
+            <span>Java</span>
+            <span>OOP</span>
+        </div>
+        <a class="project-btn" target="_blank"
+           href="https://github.com/MuhammadJabbar-321/OOP-Project-Staff-Management-System-in-java">
+           GitHub
+        </a>
+    </div>
+
+    <!-- 7 -->
+    <div class="project-card">
+        <h3>Staff Management System (C++)</h3>
+        <p>
+            Procedural programming system for managing employee data and operations efficiently.
+        </p>
+        <div class="tags">
+            <span>C++</span>
+            <span>PF</span>
+        </div>
+        <a class="project-btn" target="_blank"
+           href="https://github.com/MuhammadJabbar-321/PF-Project-Staff-Management-System-in-cpp">
+           GitHub
+        </a>
+    </div>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE / ACHIEVEMENTS -->
+<section class="section">
+
+<h2>Achievements</h2>
+
+<ul>
+<li>🏆 Talent Based Scholarship</li>
+<li>⭐ Dean’s Honor List (All Semesters)</li>
+<li>💻 Open Source Contributor</li>
+</ul>
+
+</section>
+
+<!-- CTA -->
+<section id="contact" class="section">
+
+<h2>Contact Me</h2>
+
+<p>📞 +92 3119309027</p>
+<p>✉ jm9188363@email.com</p>
+
+</section>
+
+{% endblock %}

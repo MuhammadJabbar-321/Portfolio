@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 data-aos="fade-up">Contact Me</h1>
+
+<form method="POST" class="form" data-aos="fade-up">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <textarea name="message" placeholder="Your Message"></textarea>
+
+    <button type="submit">Send Message</button>
+
+</form>
+
+{% endblock %}
