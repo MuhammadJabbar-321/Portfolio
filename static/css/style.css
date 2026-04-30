@@ -7,9 +7,10 @@ body {
     font-family: "Segoe UI", sans-serif;
     background: #0f172a;
     color: white;
+    overflow-x: hidden;
 }
 
-/* NAVBAR */
+/* ================= NAVBAR ================= */
 .navbar {
     position: sticky;
     top: 0;
@@ -44,25 +45,25 @@ body {
     color: #60a5fa;
 }
 
-.cv-btn {
-    background: linear-gradient(90deg, #2563eb, #7c3aed);
-    padding: 8px 15px;
-    border-radius: 8px;
+/* Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
     color: white;
-    text-decoration: none;
 }
 
+/* ================= HERO ================= */
 .hero {
     text-align: center;
     padding: 80px 20px;
     background: radial-gradient(circle, #1e293b, #0f172a);
     display: flex;
     flex-direction: column;
-    align-items: center;   /* 👈 CENTER EVERYTHING */
+    align-items: center;
     justify-content: center;
 }
 
-/* PROFILE IMAGE CENTER FIX */
 .profile {
     width: 150px;
     height: 150px;
@@ -76,17 +77,19 @@ body {
     margin: 0 auto;
 
     transition: 0.4s ease;
+    animation: float 4s ease-in-out infinite;
 }
 
 .profile:hover {
     transform: scale(1.08);
 }
+
 .typing-text {
     color: #cbd5e1;
     margin-top: 10px;
 }
 
-/* SECTIONS */
+/* ================= SECTIONS ================= */
 .section {
     padding: 60px 20px;
     max-width: 1000px;
@@ -97,7 +100,7 @@ body {
     color: #38bdf8;
 }
 
-/* CARDS */
+/* ================= CARDS ================= */
 .card {
     background: #1e293b;
     padding: 20px;
@@ -110,7 +113,7 @@ body {
     transform: translateY(-5px);
 }
 
-/* SKILLS */
+/* ================= SKILLS ================= */
 .skills span {
     background: #334155;
     padding: 8px 12px;
@@ -119,7 +122,7 @@ body {
     border-radius: 6px;
 }
 
-/* TIMELINE */
+/* ================= TIMELINE ================= */
 .timeline {
     border-left: 3px solid #7c3aed;
     padding-left: 20px;
@@ -129,153 +132,152 @@ body {
     margin-bottom: 20px;
 }
 
-/* BUTTON */
-.btn {
-    background: #2563eb;
-    padding: 10px 20px;
+/* ================= BUTTONS ================= */
+.btn,
+.project-btn,
+.cert-btn {
+    display: inline-block;
+    padding: 12px 18px;
+    font-size: 14px;
+
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
     color: white;
     text-decoration: none;
     border-radius: 8px;
-}
-.cert-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:20px;
+    transition: 0.3s;
 }
 
-.cert-card{
-    background: rgba(255,255,255,0.05);
-    padding:18px;
-    border-radius:12px;
-    backdrop-filter: blur(12px);
-    transition:0.3s;
-    border:1px solid rgba(255,255,255,0.08);
-}
-
-.cert-card:hover{
-    transform:translateY(-8px);
-    box-shadow:0 15px 30px rgba(0,0,0,0.4);
-    border-color:#38bdf8;
-}
-
-.cert-header{
-    display:flex;
-    align-items:center;
-    gap:12px;
-}
-
-.cert-logo{
-    width:45px;
-    height:45px;
-    object-fit:contain;
-}
-
-.cert-btn{
-    display:inline-block;
-    margin-top:12px;
-    padding:8px 14px;
-    background:linear-gradient(90deg,#2563eb,#7c3aed);
-    color:white;
-    text-decoration:none;
-    border-radius:6px;
-    transition:0.3s;
-}
-
-.cert-btn:hover{
-    transform:scale(1.05);
-}/* PROJECT GRID */
-.project-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:20px;
-}
-
-/* PROJECT CARD */
-.project-card{
-    background: rgba(255,255,255,0.05);
-    padding:20px;
-    border-radius:14px;
-    backdrop-filter: blur(12px);
-    border:1px solid rgba(255,255,255,0.08);
-    transition:0.3s;
-}
-
-.project-card:hover{
-    transform: translateY(-10px);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
-    border-color:#7c3aed;
-}
-
-/* TAGS */
-.tags{
-    margin:10px 0;
-}
-
-.tags span{
-    display:inline-block;
-    background:#1e293b;
-    padding:5px 10px;
-    margin:3px;
-    border-radius:6px;
-    font-size:12px;
-}
-
-/* BUTTON */
-.project-btn{
-    display:inline-block;
-    margin-top:10px;
-    padding:8px 14px;
-    background:linear-gradient(90deg,#2563eb,#7c3aed);
-    color:white;
-    text-decoration:none;
-    border-radius:8px;
-    transition:0.3s;
-}
-
-.project-btn:hover{
+.btn:hover,
+.project-btn:hover,
+.cert-btn:hover {
     transform: scale(1.05);
 }
+
+/* ================= CERTIFICATIONS ================= */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.cert-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 18px;
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cert-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    border-color: #38bdf8;
+}
+
+.cert-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cert-logo {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    background: white;
+    padding: 6px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    border: 2px solid rgba(124, 58, 237, 0.6);
+
+    transition: 0.4s ease;
+}
+
+.cert-logo:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* ================= PROJECTS ================= */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 14px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    border-color: #7c3aed;
+}
+
+.tags span {
+    display: inline-block;
+    background: #1e293b;
+    padding: 5px 10px;
+    margin: 3px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* ================= ANIMATION ================= */
 @keyframes float {
     0% { transform: translateY(0px); }
     50% { transform: translateY(-10px); }
     100% { transform: translateY(0px); }
 }
 
-.profile {
-    animation: float 4s ease-in-out infinite;
-}.cert-logo {
-    width: 48px;
-    height: 48px;
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
 
-    border-radius: 50%;              /* 👈 makes it round */
-    object-fit: cover;
-
-    background: white;               /* keeps logos clean */
-    padding: 6px;
-
-    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
-    border: 2px solid rgba(124, 58, 237, 0.6);
-
-    transition: 0.4s ease;
-}
-
-/* hover effect */
-.cert-logo:hover {
-    transform: scale(1.1) rotate(5deg);
-    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.4);
-}@media (max-width: 768px) {
     .navbar {
-        flex-direction: column;
-        align-items: flex-start;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
     }
 
     .nav-links {
+        display: none;
         flex-direction: column;
-        width: 100%;
-        gap: 10px;
-        margin-top: 10px;
+        position: absolute;
+        top: 60px;
+        right: 15px;
+
+        background: rgba(2, 6, 23, 0.95);
+        backdrop-filter: blur(10px);
+
+        padding: 15px;
+        border-radius: 12px;
+        width: 200px;
+
+        gap: 12px;
+
+        transform: translateY(-10px);
+        opacity: 0;
+        transition: 0.3s ease;
     }
-}@media (max-width: 768px) {
+
+    .nav-links.active {
+        display: flex;
+        transform: translateY(0);
+        opacity: 1;
+    }
+
     .hero {
         padding: 50px 15px;
     }
@@ -288,19 +290,11 @@ body {
     h1 {
         font-size: 24px;
     }
-}@media (max-width: 500px) {
+}
+
+@media (max-width: 500px) {
     .project-grid,
     .cert-grid {
         grid-template-columns: 1fr;
     }
-}body {
-    overflow-x: hidden;
-}
-
-.card, .project-card {
-    word-wrap: break-word;
-}.btn, .project-btn, .cert-btn {
-    display: inline-block;
-    padding: 12px 18px;
-    font-size: 14px;
 }

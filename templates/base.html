@@ -6,7 +6,6 @@
     <title>Jabbar Portfolio</title>
 
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 </head>
 
@@ -15,6 +14,8 @@
 <nav class="navbar">
 
     <div class="logo">Jabbar</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
 
     <ul class="nav-links">
         <li><a href="/">Home</a></li>
@@ -34,10 +35,9 @@
     {% block content %}{% endblock %}
 </div>
 
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>AOS.init();</script>
-
-<script src="{{ url_for('static', filename='js/script.js') }}"></script>
 
 </body>
 </html>
