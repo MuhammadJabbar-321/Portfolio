@@ -1,7 +1,9 @@
+// Navbar toggle
 function toggleMenu() {
     document.querySelector(".nav-links").classList.toggle("active");
 }
 
+// Typing effect
 let text = "Full Stack Developer | AI Engineer | Problem Solver";
 let i = 0;
 
@@ -16,4 +18,6 @@ function typeWriter() {
     }
 }
 
-window.onload = typeWriter;
+window.onload = function () {
+    typeWriter();
+};
