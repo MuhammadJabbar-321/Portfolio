@@ -31,7 +31,7 @@ body {
     font-weight: bold;
 }
 
-/* DESKTOP NAV */
+/* NAV LINKS (DESKTOP) */
 .nav-links {
     list-style: none;
     display: flex;
@@ -48,12 +48,26 @@ body {
     color: #60a5fa;
 }
 
-/* HAMBURGER */
+/* ================= HAMBURGER ================= */
 .menu-toggle {
     display: none;
-    font-size: 28px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+
+    width: 42px;
+    height: 42px;
+
     cursor: pointer;
-    color: white;
+    z-index: 1100;
+}
+
+.menu-toggle span {
+    width: 26px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+    transition: 0.3s;
 }
 
 /* ================= HERO ================= */
@@ -160,7 +174,7 @@ body {
     transform: translateY(-10px);
 }
 
-/* ================= CERT ================= */
+/* ================= CERTIFICATES ================= */
 .cert-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -172,6 +186,32 @@ body {
     padding: 18px;
     border-radius: 12px;
     backdrop-filter: blur(12px);
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* HEADER */
+.cert-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ================= FIXED CERT LOGO (PERFECT CIRCLE) ================= */
+.cert-logo {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    background: white;
+    padding: 4px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    border: 2px solid rgba(124, 58, 237, 0.6);
+
+    flex-shrink: 0;
 }
 
 /* ================= ANIMATION ================= */
@@ -185,7 +225,7 @@ body {
 @media (max-width: 768px) {
 
     .menu-toggle {
-        display: block;
+        display: flex;
     }
 
     .nav-links {
@@ -236,9 +276,4 @@ body {
     .cert-grid {
         grid-template-columns: 1fr;
     }
-}
-
-/* prevent layout issues */
-body {
-    overflow-x: hidden;
 }
