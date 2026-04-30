@@ -263,4 +263,44 @@ body {
 .cert-logo:hover {
     transform: scale(1.1) rotate(5deg);
     box-shadow: 0 10px 25px rgba(124, 58, 237, 0.4);
+}@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+        margin-top: 10px;
+    }
+}@media (max-width: 768px) {
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .profile {
+        width: 120px;
+        height: 120px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}@media (max-width: 500px) {
+    .project-grid,
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+}body {
+    overflow-x: hidden;
+}
+
+.card, .project-card {
+    word-wrap: break-word;
+}.btn, .project-btn, .cert-btn {
+    display: inline-block;
+    padding: 12px 18px;
+    font-size: 14px;
 }
